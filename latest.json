@@ -1,0 +1,23 @@
+{
+ "build": 103,
+ "url": "https://github.com/faizanraza12326-prog/zikartone-app/releases/download/w103/www-v103.zip",
+ "apk": {
+  "code": 65,
+  "name": "1.65",
+  "url": "https://github.com/faizanraza12326-prog/zikartone-app/releases/download/v1.65/Zikartone-1.65.apk",
+  "size": 20850699,
+  "sha256": "3dc4ccd6326c85c9a90ebb929f6e060330714fa9888d343b929ec0326a04065c",
+  "en": [
+   "11 home screen widgets",
+   "Tilawat checker that listens on your phone",
+   "Azan and reminders ring on time",
+   "New updates now come inside the app"
+  ],
+  "ur": [
+   "ہوم اسکرین کے لیے 11 ویجیٹس",
+   "تلاوت چیک کرنے کا نیا نظام، سیدھا آپ کے فون پر",
+   "اذان اور یاد دہانیاں وقت پر",
+   "اب نئی اپڈیٹ ایپ کے اندر ہی ملے گی"
+  ]
+ }
+}
